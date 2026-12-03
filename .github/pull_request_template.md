@@ -4,17 +4,17 @@
 
 ## 🛡️ Security Impact
 *Describe any potential security risks or affected components from this change.*
-  - [x] None
+  - [ ] None
   - [ ] Listed below:
 
 ## ✅ Testing
 *List any manual, exploratory, or environment-specific tests conducted.*
-  - [x] None
+  - [ ] None
   - [ ] Listed below:
 
 ## 🔙 Rollback Plan
 *List any additional steps beyond standard GitOps rollback mechanism.*
-  - [x] None
+  - [ ] None
   - [ ] Listed below:
 
 <!-- Ignore for now -->
