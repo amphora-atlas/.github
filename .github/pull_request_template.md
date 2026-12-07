@@ -16,10 +16,3 @@
 *List any additional steps beyond standard GitOps rollback mechanism.*
   - [ ] None
   - [ ] Listed below:
-
-<!-- Ignore for now -->
-<!-- Fill out these fields if you don't already have a linked linear ticket -->
-<!-- Delete this comment line and following comment line starting with "<!" -->
-<!--
-## 👥 Request Approval
-*Assign any required approvers or stakeholders in the linked Linear sub-issue, if applicable.*
